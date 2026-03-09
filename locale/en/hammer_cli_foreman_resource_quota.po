@@ -5,7 +5,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: hammer_cli_foreman_resource_quota 0.2.0\n"
+"Project-Id-Version: hammer_cli_foreman_resource_quota 0.2.1\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-01-08 13:12+0000\n"
 "PO-Revision-Date: 2025-01-08 13:12+0000\n"
